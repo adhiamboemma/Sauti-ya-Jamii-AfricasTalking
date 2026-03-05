@@ -1,0 +1,89 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sauti ya Jamii | Preserving African Oral History</title>
+    <link rel="stylesheet" href="{% static 'landing/style.css' %}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">Sauti<span> ya Jamii</span></div>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#contact" class="btn-primary">Join Waitlist</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Bridging the <span>Ancestral Gap</span> with AI</h1>
+          <p>
+            Preserving the wisdom of African elders through conversational AI
+            and voice technology. Call and listen to the stories that shape our
+            identity.
+          </p>
+          <div class="hero-btns">
+            <a href="#features" class="btn-primary">Explore Sauti AI</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <h2>The Technology of <span>Tradition</span></h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="icon">📞</div>
+            <h3>Voice AI Curators</h3>
+            <p>
+              Interact with our "Historical Curator" agents via a simple phone
+              call. Available in local dialects.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">📜</div>
+            <h3>Oral Archives</h3>
+            <p>
+              A decentralized repository of African stories, myths, and
+              historical accounts verified by communities.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="icon">💬</div>
+            <h3>SMS Summaries</h3>
+            <p>
+              Get instant summaries and transcripts of historical accounts sent
+              directly to your phone.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Sauti ya Jamii. Preserving Heritage for the Future.</p>
+    </footer>
+
+    <!-- ElevenLabs Conversational AI Widget (Hidden but active) -->
+    <elevenlabs-convai
+      agent-id="agent_9901kja7d8haf91tzg4qww2en4yk"
+    ></elevenlabs-convai>
+
+    <script
+      src="https://unpkg.com/@elevenlabs/convai-widget-embed"
+      async
+      type="text/javascript"
+    ></script>
+  </body>
+</html>
